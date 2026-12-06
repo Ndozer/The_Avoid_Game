@@ -11,7 +11,7 @@ The repository contains a single assembly program:
 The program renders a game screen through memory-mapped output devices, draws the welcome screen and game objects, and waits for input or device state changes. Its assembly routines interact with:
 
 - A memory-mapped graphics output device.
-- Keyboard or button input registers.
+- Joystick or button input registers.
 - Timing and delay loops.
 - RISC-V load/store instructions such as `lw` and `sw`.
 
